@@ -17,7 +17,9 @@ public class MoveZerosToLast {
 		{
 			arr[i]=sc.nextInt();
 		}
-		List<Integer> list= new ArrayList<>();
+		List<Integer> list= new ArrayList<>(); //collection
+		
+		// moving the non-zeros elements to the first.
 		for(int i=0; i<arr.length;i++)
 		{
 			if(arr[i]!=0)
@@ -25,6 +27,8 @@ public class MoveZerosToLast {
 				list.add(arr[i]);
 			}
 		}
+		
+		//moving the zeros elements to the last
 		for(int i=0;i<arr.length;i++)
 		{
 			if(arr[i]==0)
