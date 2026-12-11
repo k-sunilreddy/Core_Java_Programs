@@ -13,7 +13,7 @@ public class FindingMaxConsecutiveOnes {
 			if(value == 1)
 			{
 				count++;
-				maxcount=Math.max(count, maxcount);
+				maxcount=count;
 			}
 			else
 			{
